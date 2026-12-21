@@ -13,7 +13,7 @@
         },
         "has_the_recipe": {
             "conditions": {
-                "recipe": "golden_heads:golden_head"
+                "recipes": "golden_heads:golden_head"
             },
             "trigger": "minecraft:recipe_unlocked"
         }
